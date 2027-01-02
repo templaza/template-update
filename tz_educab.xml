@@ -2,7 +2,7 @@
     <update>
         <name>Educab Template</name>
         <element>tz_educab</element>
-        <version>1.0.0</version>
+        <version>1.0.1</version>
         <type>template</type>
         <client>0</client>
         <tags>
